@@ -1,6 +1,6 @@
 cask "guwen" do
-  version "0.0.1"
-  sha256 "30ad37ee2ee5dcee7b6be2c90bd9bfe035209268ffcb1bc7a76706a7aa06dd00"
+  version "0.0.2"
+  sha256 "cabde39bfbc99b51b41f229df8107f519b71fe9b51d9099f1f592d83f6935429"
 
   url "https://github.com/9zxu/guwen/releases/download/v#{version}/Guwen-#{version}.dmg"
   name "古文筆記"
