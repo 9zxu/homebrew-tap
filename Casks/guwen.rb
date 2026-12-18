@@ -12,8 +12,8 @@ cask "guwen" do
   app "Guwen.app"
 
   # Ad-hoc signed, not notarized: clear the quarantine flag so Gatekeeper does not block launch.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Guwen.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Guwen.app"]
   end
 
   zap trash: [
