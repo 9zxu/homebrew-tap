@@ -1,6 +1,6 @@
 cask "meter" do
-  version "0.0.1"
-  sha256 "4e9f9bab11289ed5004b1f09c3501cf6f9254d3592bfa2d30fbc35f305761634"
+  version "0.0.2"
+  sha256 "36d590b6305ff6039be950c1e5de4352c28e7a0a52980416a4515f5eb5127426"
 
   url "https://github.com/9zxu/meter/releases/download/v#{version}/Meter-#{version}.dmg"
   name "Meter"
