@@ -1,6 +1,6 @@
 cask "declutter-studio" do
-  version "0.0.1"
-  sha256 "500bf9a464cb051d4c928b030d1b72a7ade92ac8d2c66894f65d416101f74f29"
+  version "0.0.2"
+  sha256 "5638de86001bbad6276a3966b538a252b840474d70730c1cde4eb7a59f852ee6"
 
   url "https://github.com/9zxu/declutter-studio-mac/releases/download/v#{version}/DeclutterStudio-#{version}.dmg"
   name "Declutter Studio"
