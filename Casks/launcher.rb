@@ -1,6 +1,6 @@
 cask "launcher" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.0.1"
+  sha256 "149ba0d86f4583f74b92edb5aa3db87a420969ff4ac503edf87c57714960fdd5"
 
   url "https://github.com/9zxu/launcher/releases/download/v#{version}/Launcher-#{version}.dmg"
   name "Launcher"
